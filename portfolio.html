@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>My Portfolio</title>
+        <style>
+             /* General reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0d0f15;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: #11131b;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav .logo {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #f94d1d;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px;
+    }
+
+    .hero-text {
+      flex: 1;
+    }
+
+    .hero-text h1 {
+      font-size: 2.5rem;
+    }
+
+    .hero-text h2 {
+      font-size: 1.8rem;
+      margin: 10px 0;
+    }
+
+    .hero-text .buttons {
+      margin-top: 20px;
+    }
+
+    .hero-text .buttons a {
+      display: inline-block;
+      padding: 10px 20px;
+      margin-right: 10px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .hero-text .hire {
+      background: #f94d1d;
+      color: #fff;
+    }
+
+    .hero-text .cv {
+      border: 2px solid #f94d1d;
+      color: #f94d1d;
+    }
+
+    .hero-text .cv:hover {
+      background: #f94d1d;
+      color: #fff;
+    }
+
+    .hero-img {
+      flex: 1;
+      text-align: center;
+    }
+
+    .hero-img img {
+      width: 280px;
+      border-radius: 50%;
+      border: 5px solid #f94d1d;
+    }
+     /* About */
+    .about {
+      padding: 50px;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #f94d1d;
+    }
+
+    .about p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1rem;
+      color: #bbb;
+    }
+    /* skills */
+    .skills {
+         padding: 50px;
+         padding-left: 50px;
+         padding-right: 50px;
+      background: #0d0f15;
+    }
+    .skills h2 {
+      text-align: center;
+      color: #f94d1d;
+      margin-bottom: 20px;
+    }
+    .skills-list {
+        display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .skills-list span {
+        background: #1a1d29;
+      padding: 10px 20px;
+      border-radius: 6px;
+      border: 1px solid #333;
+    }
+
+
+        </style>
+    </head>
+    <body>
+        <!-- Navbar -->
+         <nav>
+            <div class="logo">Muhammad Huzaifa</div>
+            <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+         </nav>
+
+         <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-text">
+      <h1>Hello 👋</h1>
+      <h2>I'm <span style="color:#f94d1d;">Muhammad Huzaifa</span></h2>
+      <h2>Software Developer</h2>
+      <div class="buttons">
+        <a href="#contact" class="hire">Hire Me</a>
+        <a href="img05.png" alt="unable to download" class="cv" download>My C.V</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="manimg.jpeg" alt="Profile Picture">
+    </div>
+  </section>
+  <!-- About -->
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a passionate software developer with a love for building modern, responsive websites and applications. 
+      With years of experience in full-stack development, I specialize in creating beautiful, functional, and 
+      user-friendly digital experiences.
+    </p>
+
+    <div class="stats">
+      <div>
+        <h3>3+</h3>
+        <p>Projects</p>
+      </div>
+      <div>
+        <h3>95%</h3>
+        <p>Client Satisfaction</p>
+      </div>
+      <div>
+        <h3>2+</h3>
+        <p>Years Experience</p>
+      </div>
+    </div>
+
+    <!-- Skills -->
+  <section class="skills" id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-list">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+    </div>
+  </section>
+  
+  <!-- Projects -->
+   <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h1>Hi this is my first website</h1>
+
+         <!-- Contact -->
+  <section class="about" id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="m.huzaifa.arain.hafeez@gmail.com" style="color:#f94d1d;">m.huzaifa.arain.hafeez@gmail.com</a></p>
+  </section>
+
+    </body>
+    
+    <header>Muhammad Huzaifa</header>
+    <footer>
+        <p>© 2025 Muhammad Huzaifa. All Rights Reserved.</p>
+    </footer>
+
+</html>
